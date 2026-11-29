@@ -57,8 +57,25 @@ flowchart LR
 | [`nakama-build`](./skills/nakama-build/SKILL.md) | Build | Implements approved vertical slices cleanly using red-green-refactor TDD at pre-agreed seams with **Proof Over Claims** verification. |
 | [`nakama-ship`](./skills/nakama-ship/SKILL.md) | Ship | Runs pre-ship checks, real end-to-end verification, clean commits/PR summaries, and a 30-second retro. |
 
-## Using These Skills
+## Installation (`npx skills`)
 
-- **Antigravity:** Copy or symlink `skills/*` into your project's `.agents/skills/` directory, or globally into `~/.gemini/config/skills/`.
-- **Claude Code / Cursor / Codex:** Copy `skills/*` into your agent's skills directory (or install via `npx skills@latest add <your-user>/<your-repo>`).
-- **Not sure where to start?** Run `taichou` and describe what you're trying to build or learn.
+Install all 9 core skills into Antigravity, Claude Code, Cursor, or Codex:
+
+```bash
+npx skills add SohamShirke473/skills
+```
+
+Install a single skill:
+
+```bash
+npx skills add SohamShirke473/skills --skill sensei
+```
+
+List available skills without installing:
+
+```bash
+npx skills add SohamShirke473/skills --list
+```
+
+> **Manual install:** Copy or symlink `skills/*` into `.agents/skills/` (workspace) or `~/.gemini/config/skills/` (global).
+> **Not sure where to start?** Run `taichou` and describe what you're trying to build or learn.
